@@ -1,5 +1,5 @@
 Flask==2.3.3
-Flask-SQLAlchemy==3.0.5
+Flask-SQLAlchemy==3.1.1
 Flask-Migrate==4.0.5
 Flask-CORS==4.0.0
 Werkzeug==2.3.7
@@ -14,7 +14,7 @@ psycopg2-binary==2.9.7
 Flask==2.3.3
 Flask-CORS==4.0.0
 Flask-Migrate==4.0.5
-Flask-SQLAlchemy==3.0.5
+Flask-SQLAlchemy==3.1.1
 librouteros==3.2.1
 paramiko==3.3.1
 Pillow==10.0.1
